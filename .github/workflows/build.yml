@@ -42,7 +42,6 @@ env:
     claude-status-notify
     github-status-notify
     vercel-status-notify
-    supabase-status-notify
     ubiquiti-status-notify
     cloudflare-status-notify
     nature-status-notify

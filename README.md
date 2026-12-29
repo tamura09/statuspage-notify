@@ -15,7 +15,6 @@ thread prefix, taken from `PAGE_LABEL`:
 | `claude-status-notify` | status.claude.com | **Claude Status** |
 | `github-status-notify` | githubstatus.com | **GitHub Status** |
 | `vercel-status-notify` | vercel-status.com | **Vercel Status** |
-| `supabase-status-notify` | status.supabase.com | **Supabase Status** |
 | `ubiquiti-status-notify` | status.ui.com | **Ubiquiti Status** |
 | `cloudflare-status-notify` | cloudflarestatus.com | **Cloudflare Status** |
 | `nature-status-notify` | nature.statuspage.io | **Nature Remo Status** |
